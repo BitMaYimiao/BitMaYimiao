@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="马一喵 MaYimiao — 跨境投资与财富顾问 · AI Agent 实践者" />
+<img src="./assets/banner-zh-en.svg" width="100%" alt="马一喵 MaYimiao — 跨境投资与财富顾问 · AI Agent 实践者" />
 
 <br/>
 
