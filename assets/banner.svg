@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="马一喵 MaYimiao — 跨境投资与财富顾问 · AI Agent 实践者">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="马一喵 MaYimiao — 跨境投资与财富顾问 · AI Agent 实践者 / Cross-border Investment & Wealth Advisor">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FAFAF9"/>
@@ -23,17 +23,20 @@
   <circle cx="1010" cy="270" r="70" fill="none" stroke="#E87E28" stroke-opacity="0.18" stroke-width="1"/>
 
   <!-- 金色竖线 -->
-  <rect x="72" y="86" width="3" height="148" rx="1.5" fill="url(#gold)"/>
+  <rect x="72" y="86" width="3" height="186" rx="1.5" fill="url(#gold)"/>
 
   <text x="104" y="140" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',sans-serif"
         font-size="62" font-weight="700" fill="#0C0A09" letter-spacing="2">马一喵</text>
   <text x="108" y="184" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"
         font-size="26" font-weight="500" fill="#8A837C" letter-spacing="6">MAYIMIAO</text>
 
-  <text x="106" y="228" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',sans-serif"
+  <text x="106" y="222" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',sans-serif"
         font-size="18" fill="#5C554F">跨境投资与财富顾问 · AI Agent / 自动化工作流实践者</text>
 
-  <text x="106" y="268" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"
+  <text x="106" y="252" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"
+        font-size="14" fill="#7A726B">Cross-border Investment &amp; Wealth Advisor · AI Agent / Automation Workflow Practitioner</text>
+
+  <text x="106" y="288" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"
         font-size="13" fill="#A39A92" letter-spacing="3">MAYIMIAO.COM</text>
 
   <!-- 右上角标签 -->
