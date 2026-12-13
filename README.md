@@ -4,11 +4,6 @@
 
 <br/>
 
-**跨境投资与财富顾问 · AI Agent / 自动化工作流实践者**  
-**Cross-border Investment & Wealth Advisor · AI Agent / Automation Workflow Practitioner**
-
-<br/>
-
 [![Website](https://img.shields.io/badge/mayimiao.com-E87E28?style=flat-square&logo=safari&logoColor=white)](https://mayimiao.com)
 [![X](https://img.shields.io/badge/@BitMaYimiao-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/BitMaYimiao)
 [![Email](https://img.shields.io/badge/bitmayimiao@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bitmayimiao@gmail.com)
